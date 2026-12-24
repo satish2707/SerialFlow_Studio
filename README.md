@@ -1,10 +1,17 @@
 # SerialFlow Studio
 
-**Version 2.0.0 | Windows x64 | Offline desktop application**
+**Version 2.0.1 | Windows x64 | Offline desktop application**
 
 SerialFlow Studio helps embedded developers monitor serial traffic, test modem commands and inspect device responses across multiple COM ports.
 
-[Download Windows installer](https://github.com/satish2707/SerialFlow_Studio/releases/download/v2.0.0/SerialFlow-Studio-Setup-2.0.0.exe) · [Read the PDF manual](SerialFlow_Studio_User_Guide.pdf)
+[Download Windows installer](https://github.com/satish2707/SerialFlow_Studio/releases/download/v2.0.1/SerialFlow-Studio-Setup-2.0.1.exe) · [Read the PDF manual](SerialFlow_Studio_User_Guide.pdf)
+
+## New in 2.0.1
+
+- UTF-8 and ASCII terminals join fragmented reads into one row per message. Scroll horizontally to inspect long lines.
+- Toggle **RX/TX** labels independently of timestamps. The packet viewer retains the original reads.
+- Choose a preset baud rate or select **Custom** for a device-specific speed from 50 to 12,000,000 baud. Adapter support varies.
+- A warning identifies all-zero reads so you can check the device speed and framing.
 
 ## Capabilities
 
@@ -26,6 +33,6 @@ No account or network connection is required to run the application. Logs and sa
 
 ## Verify the installer
 
-SHA-256: `9913a91bd01ea297ba634292bb7d456906ca3314570e4e50327456607fefb553`
+SHA-256: `583046dba0541d215d0774b87d1ab0465f7c0339cc69153169ba303921fa1c37`
 
 Copyright Satish Kanawade. All rights reserved.
