@@ -1,69 +1,31 @@
 # SerialFlow Studio
 
-**Version:** v1.0.1  
-**Platform:** Windows  
-**Author:** Satish Kanawade
+**Version 2.0.0 | Windows x64 | Offline desktop application**
 
-SerialFlow Studio is a professional USB-to-serial communication tool for firmware debugging, command testing, terminal monitoring, and serial data logging.
+SerialFlow Studio helps embedded developers monitor serial traffic, test modem commands and inspect device responses across multiple COM ports.
 
-## What Is Included
+[Download Windows installer](https://github.com/satish2707/SerialFlow_Studio/releases/download/v2.0.0/SerialFlow-Studio-Setup-2.0.0.exe) · [Read the PDF manual](SerialFlow_Studio_User_Guide.pdf)
 
-| File | Description |
-|---|---|
-| `SerialFlow_Studio.exe` | Windows application |
-| `SerialFlow_Studio_User_Guide.pdf` | Complete setup and usage guide |
-| `SHA256SUMS.txt` | Checksums for file verification |
+## Capabilities
 
-## Key Features
+| Workspace | Features |
+| --- | --- |
+| Terminal | Independent port tabs, device profiles, saved commands, repeat sends, raw file transfer and two-port bridging |
+| AT tester | Editable Quectel, generic cellular, SIMCom and ESP-AT presets, response timing, errors and timeouts |
+| Protocols | Modbus RTU coil and register access, DWIN VP reads and writes, frame preview |
+| Inspection | Live sensor charts, byte inspection, HEX and float conversion, CRC and checksums |
+| Recording | Separate TX and RX logs, timestamped text or CSV, raw binary, rotation and local log viewer |
 
-- Auto-detect available COM ports
-- Select common baud rates such as 9600, 115200, and 921600
-- Connect and disconnect from USB-to-serial devices
-- View incoming serial data in a terminal-style window
-- Send commands to the connected serial device
-- Enable optional timestamps for received data
-- Record serial logs to a text file
-- Detect disconnected USB serial devices and update status safely
+## Quick start
 
-## Quick Start
+1. Install SerialFlow Studio on 64-bit Windows with Microsoft Edge WebView2 Runtime and the appropriate USB adapter driver.
+2. Select **Open demo port** to try simulated readings. In **AT tester**, run `AT+CSQ` for a simulated signal response.
+3. For hardware, disconnect the demo, select the device's COM port and match its serial settings before connecting. Verify the device model and destination before issuing commands or writes.
 
-1. Download `SerialFlow_Studio.exe`.
-2. Connect your USB-to-serial adapter or target board.
-3. Open SerialFlow Studio.
-4. Select the COM port.
-5. Select the baud rate used by your device.
-6. Click **Connect**.
-7. Use the terminal window to monitor data, send commands, and record logs.
+No account or network connection is required to run the application. Logs and saved settings remain on the local PC. The demo and automated tests do not certify compatibility with a specific hardware model.
 
-For detailed instructions, open:
+## Verify the installer
 
-`SerialFlow_Studio_User_Guide.pdf`
+SHA-256: `9913a91bd01ea297ba634292bb7d456906ca3314570e4e50327456607fefb553`
 
-## System Requirements
-
-- Windows 10 or later
-- USB-to-serial adapter or target device
-- Correct Windows driver installed for the USB-to-serial chip
-- Available COM port
-
-## File Verification
-
-Use `SHA256SUMS.txt` to verify that downloaded files match the published checksums.
-
-PowerShell example:
-
-```powershell
-Get-FileHash .\SerialFlow_Studio.exe -Algorithm SHA256
-```
-
-Compare the result with the checksum listed in `SHA256SUMS.txt`.
-
-## Notes
-
-- This repository contains the public release package only.
-- Source code is not included in this public repository.
-- If Windows shows a security prompt, confirm that you downloaded the file from this repository before running it.
-
-## License
-
-Copyright (c) Satish Kanawade. All rights reserved.
+Copyright Satish Kanawade. All rights reserved.
